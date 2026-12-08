@@ -70,26 +70,6 @@ If `cgpa` exceeds `4.0`, the API returns a structured `400 Bad Request`:
 }
 ```
 
-## Setup
-
-1. Clone the repo:
-   ```
-   git clone https://github.com/iman-tahir/student-management-api.git
-   ```
-2. Create a PostgreSQL database named `student_db`.
-3. Update `src/main/resources/application.properties` with your local database credentials:
-   ```properties
-   spring.datasource.url=jdbc:postgresql://localhost:5432/student_db
-   spring.datasource.username=postgres
-   spring.datasource.password=your_password_here
-   spring.jpa.hibernate.ddl-auto=update
-   ```
-4. Run the app:
-   ```
-   ./mvnw spring-boot:run
-   ```
-5. Test endpoints using Postman at `http://localhost:8080/students`.
-
 
 
 ## Status
